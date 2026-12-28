@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "checks": 6,
+  "failed": 0,
+  "entries": 67,
+  "total_bytes": 4965920,
+  "generated_at": "2026-12-28T14:13:25.259Z",
+  "details": [
+    {
+      "ok": true,
+      "label": "素材清单.csv 存在",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "label": "素材清单.sha256 存在",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "label": "素材清单.csv 表头包含 path/bytes/sha256/source/license",
+      "detail": "path,bytes,sha256,kind,source,license"
+    },
+    {
+      "ok": true,
+      "label": "素材清单.csv 逐条核验（存在/字节/sha256/来源/授权）",
+      "detail": "67 条，共 4965920 字节；问题 0"
+    },
+    {
+      "ok": true,
+      "label": "素材清单.sha256 逐条核验（sha256sum -c 等价）",
+      "detail": "67/67 通过"
+    },
+    {
+      "ok": true,
+      "label": "素材清单.csv 与 素材清单.sha256 条目数一致",
+      "detail": "67 vs 67"
+    }
+  ]
+}

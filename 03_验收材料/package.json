@@ -1,0 +1,21 @@
+{
+  "name": "muke-dashboard-verify",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "《暮课 · 学情看板》验收材料：Playwright 驱动 + 原生断言；参考成品本身零第三方依赖",
+  "scripts": {
+    "verify": "node verify/run-all.mjs",
+    "unit": "node verify/unit.test.mjs",
+    "e2e": "node verify/e2e.spec.mjs",
+    "metrics": "node verify/metrics.mjs",
+    "export": "node verify/export.mjs",
+    "visual": "node verify/visual-diff.mjs",
+    "mapping": "node verify/mapping.mjs",
+    "uniqueness": "node verify/uniqueness.mjs",
+    "hashes": "node verify/check-hashes.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "ok": true,
+  "checks": 11,
+  "failed": 0,
+  "requirement_count": 16,
+  "rubric_count": 24,
+  "mapping_rows": 16,
+  "covered_rubric": 24,
+  "generated_at": "2026-12-28T14:10:13.955Z",
+  "details": [
+    {
+      "ok": true,
+      "label": "R1–R16 需求全部存在",
+      "detail": "16 条"
+    },
+    {
+      "ok": true,
+      "label": "00_需求.md 含 AC1–AC5 验收对照",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "label": "rubric 共 24 条（V1–V5、F1–F12、Q1–Q7）",
+      "detail": "24 条"
+    },
+    {
+      "ok": true,
+      "label": "rubric 每条均有\"是/否\"二元判定条件",
+      "detail": "缺列 0"
+    },
+    {
+      "ok": true,
+      "label": "mapping.csv 表头完整",
+      "detail": "requirement,rubric_ids,files,verify_cmd,assertion"
+    },
+    {
+      "ok": true,
+      "label": "mapping.csv 覆盖 R1–R16",
+      "detail": "16 行"
+    },
+    {
+      "ok": true,
+      "label": "rubric 24 条全部被需求映射覆盖",
+      "detail": "覆盖 24 条"
+    },
+    {
+      "ok": true,
+      "label": "mapping.csv 中的 rubric 编号均有效",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "label": "mapping.csv 引用的文件全部存在",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "label": "四部分 + 验收交付文件齐全",
+      "detail": "23 项均在"
+    },
+    {
+      "ok": true,
+      "label": "mapping.csv 的 verify_cmd 脚本全部存在",
+      "detail": "verify/e2e.spec.mjs, verify/unit.test.mjs, verify/replay.mjs, verify/visual-diff.mjs, verify/perf.mjs, verify/check-hashes.mjs, verify/uniqueness.mjs"
+    }
+  ]
+}

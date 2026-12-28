@@ -1,0 +1,414 @@
+{
+  "source": "01_输入素材/data/stage_config.json#waves",
+  "derived_at": "2026-12-28T13:43:51.297Z",
+  "count": 10,
+  "total_enemies": 24,
+  "waves": [
+    {
+      "id": 1,
+      "title": "侦察哨兵",
+      "maxFrames": 1800,
+      "boss": false,
+      "enemies": [
+        "scout"
+      ],
+      "spawns": [
+        {
+          "type": "scout",
+          "count": 8,
+          "startF": 30,
+          "every": 45,
+          "xs": [
+            200,
+            1080,
+            360,
+            920,
+            260,
+            1020,
+            520,
+            760
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "蜂群突袭",
+      "maxFrames": 1800,
+      "boss": false,
+      "enemies": [
+        "swarm",
+        "scout"
+      ],
+      "spawns": [
+        {
+          "type": "swarm",
+          "count": 10,
+          "startF": 20,
+          "every": 26,
+          "xs": [
+            160,
+            1120,
+            300,
+            980,
+            440,
+            840,
+            580,
+            700,
+            240,
+            1040
+          ]
+        },
+        {
+          "type": "scout",
+          "count": 4,
+          "startF": 260,
+          "every": 70,
+          "xs": [
+            400,
+            880,
+            640,
+            640
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "炮艇前哨",
+      "maxFrames": 1800,
+      "boss": false,
+      "enemies": [
+        "gunboat",
+        "swarm"
+      ],
+      "spawns": [
+        {
+          "type": "gunboat",
+          "count": 2,
+          "startF": 30,
+          "every": 200,
+          "xs": [
+            260,
+            1020
+          ]
+        },
+        {
+          "type": "swarm",
+          "count": 6,
+          "startF": 150,
+          "every": 40,
+          "xs": [
+            200,
+            1080,
+            420,
+            860,
+            640,
+            640
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "自爆来袭",
+      "maxFrames": 2000,
+      "boss": false,
+      "enemies": [
+        "kamikaze",
+        "gunboat",
+        "scout"
+      ],
+      "spawns": [
+        {
+          "type": "kamikaze",
+          "count": 4,
+          "startF": 60,
+          "every": 90,
+          "xs": [
+            360,
+            920,
+            640,
+            640
+          ]
+        },
+        {
+          "type": "gunboat",
+          "count": 1,
+          "startF": 240,
+          "every": 0,
+          "xs": [
+            640
+          ]
+        },
+        {
+          "type": "scout",
+          "count": 4,
+          "startF": 420,
+          "every": 45,
+          "xs": [
+            200,
+            1080,
+            480,
+            800
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "巡洋舰 刻耳柏洛斯",
+      "maxFrames": 7200,
+      "boss": true,
+      "enemies": [
+        "boss1"
+      ],
+      "spawns": [
+        {
+          "type": "boss1",
+          "count": 1,
+          "startF": 20,
+          "every": 0,
+          "xs": [
+            640
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "护卫编队",
+      "maxFrames": 2000,
+      "boss": false,
+      "enemies": [
+        "escort",
+        "swarm",
+        "scout"
+      ],
+      "spawns": [
+        {
+          "type": "escort",
+          "count": 2,
+          "startF": 30,
+          "every": 260,
+          "xs": [
+            360,
+            920
+          ]
+        },
+        {
+          "type": "swarm",
+          "count": 6,
+          "startF": 120,
+          "every": 40,
+          "xs": [
+            200,
+            1080,
+            400,
+            880,
+            640,
+            640
+          ]
+        },
+        {
+          "type": "scout",
+          "count": 3,
+          "startF": 360,
+          "every": 50,
+          "xs": [
+            480,
+            800,
+            640
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "混编突防",
+      "maxFrames": 2200,
+      "boss": false,
+      "enemies": [
+        "gunboat",
+        "kamikaze",
+        "swarm"
+      ],
+      "spawns": [
+        {
+          "type": "gunboat",
+          "count": 2,
+          "startF": 30,
+          "every": 220,
+          "xs": [
+            280,
+            1000
+          ]
+        },
+        {
+          "type": "kamikaze",
+          "count": 4,
+          "startF": 120,
+          "every": 80,
+          "xs": [
+            420,
+            860,
+            640,
+            640
+          ]
+        },
+        {
+          "type": "swarm",
+          "count": 6,
+          "startF": 300,
+          "every": 36,
+          "xs": [
+            200,
+            1080,
+            360,
+            920,
+            520,
+            760
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "饱和火力",
+      "maxFrames": 2200,
+      "boss": false,
+      "enemies": [
+        "escort",
+        "gunboat",
+        "kamikaze",
+        "swarm"
+      ],
+      "spawns": [
+        {
+          "type": "escort",
+          "count": 1,
+          "startF": 30,
+          "every": 0,
+          "xs": [
+            640
+          ]
+        },
+        {
+          "type": "gunboat",
+          "count": 2,
+          "startF": 200,
+          "every": 200,
+          "xs": [
+            240,
+            1040
+          ]
+        },
+        {
+          "type": "kamikaze",
+          "count": 3,
+          "startF": 360,
+          "every": 80,
+          "xs": [
+            400,
+            880,
+            640
+          ]
+        },
+        {
+          "type": "swarm",
+          "count": 6,
+          "startF": 460,
+          "every": 36,
+          "xs": [
+            200,
+            1080,
+            480,
+            800,
+            640,
+            640
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "旗舰前夜",
+      "maxFrames": 2400,
+      "boss": false,
+      "enemies": [
+        "escort",
+        "gunboat",
+        "kamikaze",
+        "swarm"
+      ],
+      "spawns": [
+        {
+          "type": "escort",
+          "count": 2,
+          "startF": 30,
+          "every": 240,
+          "xs": [
+            300,
+            980
+          ]
+        },
+        {
+          "type": "gunboat",
+          "count": 2,
+          "startF": 200,
+          "every": 200,
+          "xs": [
+            220,
+            1060
+          ]
+        },
+        {
+          "type": "kamikaze",
+          "count": 4,
+          "startF": 300,
+          "every": 80,
+          "xs": [
+            400,
+            880,
+            640,
+            640
+          ]
+        },
+        {
+          "type": "swarm",
+          "count": 6,
+          "startF": 500,
+          "every": 34,
+          "xs": [
+            200,
+            1080,
+            520,
+            760,
+            640,
+            640
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "星环旗舰 赫利俄斯",
+      "maxFrames": 9000,
+      "boss": true,
+      "enemies": [
+        "boss2"
+      ],
+      "spawns": [
+        {
+          "type": "boss2",
+          "count": 1,
+          "startF": 20,
+          "every": 0,
+          "xs": [
+            640
+          ]
+        }
+      ]
+    }
+  ]
+}

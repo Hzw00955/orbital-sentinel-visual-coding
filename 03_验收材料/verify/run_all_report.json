@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "steps": 8,
+  "failed": 0,
+  "total_ms": 159154,
+  "finished_at": "2026-12-28T14:10:14.849Z",
+  "results": [
+    {
+      "step": "unit.test.mjs",
+      "ok": true,
+      "exit": 0,
+      "ms": 349,
+      "tail": "  [OK] T12 validateStageConfig 合法通过、破坏能报错\n  [OK] T13 Entities.buildVolley 弹道生成\n  [OK] T14 Waves.buildQueue / totalEnemies / isBossWave\n  [OK] T15 Waves.upgradeOffers 三选一\n  [OK] T16 Replay 位掩码往返\nunits: 16/16 tests passed, 155 assertions, 0 failed"
+    },
+    {
+      "step": "replay.mjs",
+      "ok": true,
+      "exit": 0,
+      "ms": 1700,
+      "tail": "replay: PASS (26 passed, 0 failed)"
+    },
+    {
+      "step": "perf.mjs",
+      "ok": true,
+      "exit": 0,
+      "ms": 5670,
+      "tail": "perf: PASS (13 passed, 0 failed)"
+    },
+    {
+      "step": "e2e.spec.mjs",
+      "ok": true,
+      "exit": 0,
+      "ms": 144596,
+      "tail": "  [OK] T9 难度与种子选择生效并持久化\n  [OK] T10 autoPlay 标准难度 seed=42：结果页、战绩表、最高分、刷新后持久化\n  [OK] T11 导出战绩卡 PNG（1200×675）、本机战绩 CSV（BOM/9列）、本局回放 JSON\n  [OK] T12 导入回放 JSON 并 8× 速重放：末帧哈希一致（回放不写存档）\n  [OK] T13 375×812 窄屏：无横向溢出，开局后触屏摇杆与 3 个按钮可见可用\ne2e: 13 passed, 0 failed; consoleErrors=0; pageErrors=0"
+    },
+    {
+      "step": "visual-diff.mjs",
+      "ok": true,
+      "exit": 0,
+      "ms": 5652,
+      "tail": "  [OK] frame 600 尺寸 1280×720 — 1280x720\n  [OK] frame 600 像素差异 ≤1.5% — {\"diff\":0,\"total\":921600,\"ratioPct\":0,\"thresholdPct\":1.5}\n  [OK] frame 1800 状态对齐 — tick=1800 wave=4 score=34974 hash=623b1eca\n  [OK] frame 1800 尺寸 1280×720 — 1280x720\n  [OK] frame 1800 像素差异 ≤1.5% — {\"diff\":0,\"total\":921600,\"ratioPct\":0,\"thresholdPct\":1.5}\nvisual-diff: PASS — 9/9 checks"
+    },
+    {
+      "step": "mapping.mjs",
+      "ok": true,
+      "exit": 0,
+      "ms": 306,
+      "tail": "  [OK] rubric 24 条全部被需求映射覆盖 — 覆盖 24 条\n  [OK] mapping.csv 中的 rubric 编号均有效\n  [OK] mapping.csv 引用的文件全部存在\n  [OK] 四部分 + 验收交付文件齐全 — 23 项均在\n  [OK] mapping.csv 的 verify_cmd 脚本全部存在 — verify/e2e.spec.mjs, verify/unit.test.mjs, verify/replay.mjs, verify/visual-diff.mjs, verify/perf.mjs, verify/check-hashes.mjs, verify/uniqueness.mjs\nmapping: PASS — 11/11 checks"
+    },
+    {
+      "step": "uniqueness.mjs",
+      "ok": true,
+      "exit": 0,
+      "ms": 420,
+      "tail": "  [OK] 公开板快照 100 条可用 — 100 条 @ 2026-12-28T13:40:11.518Z\n  [OK] 公开板快照标题中无同题名/同关键词 — 扫描 100 条，0 命中\n  [OK] 同场景/同题型对比表（太空射击）无重名题目 — 32 条同场景题目，命题关键词命中 0\n  [OK] board-comparison 列出 32 条太空射击单号 — 10150,10151,10152 …\n  [OK] 差异维度已列（题名/子题/素材/数据/需求/rubric） — title,subtopic,assets,data,requirements,rubric\nuniqueness: PASS — 11/11 checks"
+    },
+    {
+      "step": "check-hashes.mjs",
+      "ok": true,
+      "exit": 0,
+      "ms": 447,
+      "tail": "  [OK] 素材清单.sha256 存在\n  [OK] 素材清单.csv 表头包含 path/bytes/sha256/source/license — path,bytes,sha256,kind,source,license\n  [OK] 素材清单.csv 逐条核验（存在/字节/sha256/来源/授权） — 67 条，共 4965920 字节；问题 0\n  [OK] 素材清单.sha256 逐条核验（sha256sum -c 等价） — 67/67 通过\n  [OK] 素材清单.csv 与 素材清单.sha256 条目数一致 — 67 vs 67\ncheck-hashes: PASS — 6/6 checks"
+    }
+  ]
+}

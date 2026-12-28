@@ -1,0 +1,142 @@
+{
+  "source": "界面与文本资源（由 stage_config.json 的 meta/labels 及 02_参考成品 中文案抽取，供出题与本地化参考）",
+  "game": {
+    "task": "10175",
+    "scene": "太空射击",
+    "type": "网页游戏",
+    "difficulty": "专家",
+    "game": "星港残响 · 轨道突围",
+    "version": "2.0",
+    "seed": 10175,
+    "defaultSeed": 42
+  },
+  "ui": {
+    "title": "星港残响 · 轨道突围",
+    "tagline": "星港第七码头告急。驾驶「黎明号」穿过十道封锁线，击毁两艘旗舰，把补给船送出轨道。",
+    "difficulty_labels": {
+      "recruit": "新兵",
+      "standard": "标准",
+      "veteran": "老兵"
+    },
+    "buttons": {
+      "start": "开始任务",
+      "demo": "载入演示回放（自动通关，约 40 秒）",
+      "import": "导入回放 JSON",
+      "help": "说明 H",
+      "soundOn": "音效 开",
+      "soundOff": "音效 关",
+      "pause": "暂停 P"
+    },
+    "toggles": {
+      "highContrast": "强对比模式 F",
+      "reducedFlash": "减弱闪光抖动",
+      "colorblind": "色弱友好配色",
+      "autoFire": "自动射击 T"
+    },
+    "weaponNames": {
+      "spread": "spread",
+      "homing": "homing",
+      "pierce": "pierce"
+    },
+    "enemyNames": {
+      "scout": {
+        "label": "侦察",
+        "hp": 3,
+        "score": 100,
+        "r": 14
+      },
+      "swarm": {
+        "label": "蜂群",
+        "hp": 2,
+        "score": 70,
+        "r": 10
+      },
+      "gunboat": {
+        "label": "炮艇",
+        "hp": 12,
+        "score": 300,
+        "r": 22
+      },
+      "kamikaze": {
+        "label": "自爆",
+        "hp": 3,
+        "score": 150,
+        "r": 13
+      },
+      "escort": {
+        "label": "护卫",
+        "hp": 14,
+        "score": 350,
+        "r": 24
+      },
+      "boss1": {
+        "label": "刻耳柏洛斯",
+        "hp": 650,
+        "score": 3000,
+        "r": 62
+      },
+      "boss2": {
+        "label": "赫利俄斯",
+        "hp": 1100,
+        "score": 6000,
+        "r": 72
+      }
+    },
+    "waves": [
+      {
+        "id": 1,
+        "title": "侦察哨兵"
+      },
+      {
+        "id": 2,
+        "title": "蜂群突袭"
+      },
+      {
+        "id": 3,
+        "title": "炮艇前哨"
+      },
+      {
+        "id": 4,
+        "title": "自爆来袭"
+      },
+      {
+        "id": 5,
+        "title": "巡洋舰 刻耳柏洛斯"
+      },
+      {
+        "id": 6,
+        "title": "护卫编队"
+      },
+      {
+        "id": 7,
+        "title": "混编突防"
+      },
+      {
+        "id": 8,
+        "title": "饱和火力"
+      },
+      {
+        "id": 9,
+        "title": "旗舰前夜"
+      },
+      {
+        "id": 10,
+        "title": "星环旗舰 赫利俄斯"
+      }
+    ],
+    "ranks": {
+      "S": 100000,
+      "A": 70000,
+      "B": 45000
+    },
+    "bonuses": {
+      "clearBase": 3000,
+      "parSeconds": 480,
+      "perSecond": 10
+    },
+    "combo": {
+      "windowFrames": 120,
+      "max": 5
+    }
+  }
+}

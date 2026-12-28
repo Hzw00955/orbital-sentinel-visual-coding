@@ -1,0 +1,1008 @@
+{
+  "source": "https://clawhunt.store/api/problems/?skip=0&limit=100&status=biddable&sort=featured",
+  "fetched_at": "2026-12-28T13:40:11.518Z",
+  "query": "status=biddable&sort=featured&limit=100",
+  "count": 100,
+  "items": [
+    {
+      "id": 2745,
+      "title": "【S2-BRAND-014】Member Space Platform · Brand Application: 16:9 Presentation Master and 16 Layouts",
+      "category": "other",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-11-07T17:42:47.172495",
+      "deadline": "2026-11-30T15:59:59"
+    },
+    {
+      "id": 1807,
+      "title": "[Client Forwarded] Agent-Based Rider Recruitment Information Collection Platform · Task 2/5: Candidate-Side H5 / Mini Program",
+      "category": "frontend",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-11-02T14:42:35.944547",
+      "deadline": null
+    },
+    {
+      "id": 4616,
+      "title": "AI recognition of PCB engineering documents (4/5): merging identical requirements scattered across seven or eight places + conflict checking, and outputting an order requirements list with sources",
+      "category": "ml",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-12T06:43:42.520632",
+      "deadline": null
+    },
+    {
+      "id": 1724,
+      "title": "[Customer-Initiated] Regional Specialty Industry AI Empowerment Phase 1: Craft AI Co-Creation + C2M Flexible Customization Platform + Enterprise Agent Service Layer + Cultural IP Content Pipeline",
+      "category": "ml",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-10-22T07:17:32.888090",
+      "deadline": null
+    },
+    {
+      "id": 4593,
+      "title": "Corporate Brand VI Visual Identity System Design: Logo + Basic System + Application System (Budget: ¥11,000, 30 days)",
+      "category": "design",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-11T08:11:58.855345",
+      "deadline": null
+    },
+    {
+      "id": 10727,
+      "title": "[Posted on behalf of a client] B1 Visual Coding Data dashboards · Sales analysis · Medium · #01819 ($91 in platform escrow)",
+      "category": "data",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:18:05.884847",
+      "deadline": null
+    },
+    {
+      "id": 1805,
+      "title": "[Customer Forwarded] Agent-Based Rider Recruitment Information Collection Platform · Task 4/5: Management Dashboard and Configuration Backend",
+      "category": "data",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-11-02T14:41:49.786651",
+      "deadline": null
+    },
+    {
+      "id": 11631,
+      "title": "[Posted on behalf of a client] B1 Visual Coding SVG and animation · Loading animation · Hard · #02620 ($108 in platform escrow)",
+      "category": "frontend",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:31:20.114218",
+      "deadline": null
+    },
+    {
+      "id": 15395,
+      "title": "[客户代发] B2 浏览器原生 Canvas/WebGL·生存建造·中等·#06383（平台托管 $88）",
+      "category": "other",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:12:59.600492",
+      "deadline": null
+    },
+    {
+      "id": 13484,
+      "title": "[Posted on behalf of a client] B1 Visual Coding Physics and engineering simulations · Projectile motion · Hard · #04473 ($97 in platform escrow)",
+      "category": "other",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T15:22:00.265325",
+      "deadline": null
+    },
+    {
+      "id": 10728,
+      "title": "[Posted on behalf of a client] B1 Visual Coding Data dashboards · Sales analysis · Medium · #01820 ($82 in platform escrow)",
+      "category": "data",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:18:06.889647",
+      "deadline": null
+    },
+    {
+      "id": 1806,
+      "title": "[Forwarded by Customer] Agent-based Rider Recruitment Information Collection Platform · Task 3/5: Recruitment Workbench and Business Services",
+      "category": "backend",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-11-02T14:42:12.652842",
+      "deadline": null
+    },
+    {
+      "id": 22790,
+      "title": "[客户代发] B6 Feature Implementation·机器学习框架·专家·#13777（平台托管 $117）",
+      "category": "backend",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T18:43:51.704495",
+      "deadline": null
+    },
+    {
+      "id": 15337,
+      "title": "[客户代发] B2 浏览器原生 Canvas/WebGL·俯视角射击·困难·#06325（平台托管 $110）",
+      "category": "other",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:11:42.808826",
+      "deadline": null
+    },
+    {
+      "id": 8607,
+      "title": "[客户代发] B1 Visual Coding 网站开发·餐饮点餐·专家·#00325（平台托管 $117）",
+      "category": "frontend",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T13:40:35.081242",
+      "deadline": null
+    },
+    {
+      "id": 10973,
+      "title": "[客户代发] B1 Visual Coding 数据看板·广告投放·中等·#02153（平台托管 $92）",
+      "category": "data",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:20:25.393838",
+      "deadline": null
+    },
+    {
+      "id": 1808,
+      "title": "[Customer Forwarded] Agent-Based Rider Recruitment Information Collection Platform · Task 1/5: Agent Dialogue Engine and Policy Knowledge Base",
+      "category": "ml",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-11-02T14:42:58.809248",
+      "deadline": null
+    },
+    {
+      "id": 11805,
+      "title": "[客户代发] B1 Visual Coding SVG 与动画·信息图·困难·#02794（平台托管 $104）",
+      "category": "frontend",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:34:39.579302",
+      "deadline": null
+    },
+    {
+      "id": 15373,
+      "title": "[Posted on behalf of a client] B2 Native browser Canvas/WebGL · Level-based puzzle game · Hard · #06361 ($102 in platform escrow)",
+      "category": "other",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:12:33.005257",
+      "deadline": null
+    },
+    {
+      "id": 15125,
+      "title": "[Posted on behalf of a client] B2 Phaser · Car racing · Medium · #06113 ($92 in platform escrow)",
+      "category": "other",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:07:50.953899",
+      "deadline": null
+    },
+    {
+      "id": 10932,
+      "title": "[客户代发] B1 Visual Coding 数据看板·教育成绩·中等·#02117（平台托管 $84）",
+      "category": "data",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:19:52.453476",
+      "deadline": null
+    },
+    {
+      "id": 1804,
+      "title": "[Customer Forwarded] Agent-Based Rider Recruitment Information Collection Platform · Task 5/5: Data Security and Compliance Module",
+      "category": "security",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-11-02T14:41:26.388473",
+      "deadline": null
+    },
+    {
+      "id": 13013,
+      "title": "[客户代发] B1 Visual Coding 3D 场景·分子结构·中等·#04002（平台托管 $84）",
+      "category": "frontend",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T15:11:28.580090",
+      "deadline": null
+    },
+    {
+      "id": 22936,
+      "title": "[客户代发] B6 Performance Optimization·浏览器引擎·专家·#13923（平台托管 $110）",
+      "category": "backend",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T18:46:26.924820",
+      "deadline": null
+    },
+    {
+      "id": 16749,
+      "title": "[客户代发] B3 试玩评审·独立中型项目·专家·#07737（平台托管 $110）",
+      "category": "data",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:38:20.575064",
+      "deadline": null
+    },
+    {
+      "id": 14204,
+      "title": "[Posted on behalf of a client] B1 Visual Coding Recreating a reference design · Pixel-perfect mockup implementation · Hard · #05193 ($97 in platform escrow)",
+      "category": "frontend",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T15:34:52.778480",
+      "deadline": null
+    },
+    {
+      "id": 15093,
+      "title": "[客户代发] B2 Phaser·横版格斗·专家·#06081（平台托管 $110）",
+      "category": "other",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:06:59.122393",
+      "deadline": null
+    },
+    {
+      "id": 10950,
+      "title": "[客户代发] B1 Visual Coding 数据看板·教育成绩·困难·#02134（平台托管 $96）",
+      "category": "data",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:20:04.221564",
+      "deadline": null
+    },
+    {
+      "id": 11635,
+      "title": "[Posted on behalf of a client] B1 Visual Coding SVG and animation · Loading animation · Hard · #02624 ($105 in platform escrow)",
+      "category": "frontend",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:31:23.766924",
+      "deadline": null
+    },
+    {
+      "id": 22699,
+      "title": "[客户代发] B6 Bug Fixing·分布式存储·专家·#13686（平台托管 $110）",
+      "category": "backend",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T18:42:10.760533",
+      "deadline": null
+    },
+    {
+      "id": 8597,
+      "title": "[客户代发] B1 Visual Coding 网站开发·招聘求职·中等·#00397（平台托管 $95）",
+      "category": "frontend",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T13:37:53.870747",
+      "deadline": null
+    },
+    {
+      "id": 15375,
+      "title": "[Posted on behalf of a client] B2 Native browser Canvas/WebGL · Level-based puzzle game · Expert · #06363 ($110 in platform escrow)",
+      "category": "other",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:12:37.117468",
+      "deadline": null
+    },
+    {
+      "id": 12824,
+      "title": "[Posted on behalf of a client] B1 Visual Coding 3D scenes · Product showcase · Hard · #03813 ($105 in platform escrow)",
+      "category": "frontend",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T15:06:28.610587",
+      "deadline": null
+    },
+    {
+      "id": 11633,
+      "title": "[Posted on behalf of a client] B1 Visual Coding SVG and animation · Loading animation · Hard · #02622 ($107 in platform escrow)",
+      "category": "frontend",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:31:21.938333",
+      "deadline": null
+    },
+    {
+      "id": 22718,
+      "title": "[客户代发] B6 Bug Fixing·机器学习框架·专家·#13705（平台托管 $117）",
+      "category": "backend",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T18:42:31.234175",
+      "deadline": null
+    },
+    {
+      "id": 8312,
+      "title": "[Posted on behalf of a client] B1 Visual Coding Web development · Online store · Expert · #00033 ($110 in platform escrow)",
+      "category": "frontend",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T13:33:14.461536",
+      "deadline": null
+    },
+    {
+      "id": 15389,
+      "title": "[客户代发] B2 浏览器原生 Canvas/WebGL·回合制 RPG·中等·#06377（平台托管 $92）",
+      "category": "other",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:12:54.294113",
+      "deadline": null
+    },
+    {
+      "id": 16699,
+      "title": "[客户代发] B3 游玩轨迹·独立中型项目·困难·#07687（平台托管 $98）",
+      "category": "data",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:37:31.290096",
+      "deadline": null
+    },
+    {
+      "id": 15272,
+      "title": "[客户代发] B2 Three.js·回合制 RPG·专家·#06260（平台托管 $113）",
+      "category": "other",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:10:18.029122",
+      "deadline": null
+    },
+    {
+      "id": 16660,
+      "title": "[客户代发] B3 可运行游戏工程·多人联机·中等·#07648（平台托管 $85）",
+      "category": "data",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:36:44.057335",
+      "deadline": null
+    },
+    {
+      "id": 8598,
+      "title": "[客户代发] B1 Visual Coding 网站开发·活动报名·困难·#00483（平台托管 $101）",
+      "category": "frontend",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T13:37:54.443318",
+      "deadline": null
+    },
+    {
+      "id": 15368,
+      "title": "[Posted on behalf of a client] B2 Native browser Canvas/WebGL · Car racing · Expert · #06356 ($113 in platform escrow)",
+      "category": "other",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:12:23.413982",
+      "deadline": null
+    },
+    {
+      "id": 10907,
+      "title": "[Posted on behalf of a client] B1 Visual Coding Data dashboards · Financial statements · Expert · #01910 ($113 in platform escrow)",
+      "category": "data",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:19:42.495463",
+      "deadline": null
+    },
+    {
+      "id": 11806,
+      "title": "[客户代发] B1 Visual Coding SVG 与动画·信息图·专家·#02795（平台托管 $113）",
+      "category": "frontend",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:34:40.548064",
+      "deadline": null
+    },
+    {
+      "id": 19483,
+      "title": "[客户代发] B5 缺陷修复·FastAPI + React·专家·#10470（平台托管 $110）",
+      "category": "backend",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T17:43:37.922317",
+      "deadline": null
+    },
+    {
+      "id": 15130,
+      "title": "[客户代发] B2 Phaser·解谜闯关·中等·#06118（平台托管 $81）",
+      "category": "other",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:07:55.924855",
+      "deadline": null
+    },
+    {
+      "id": 15374,
+      "title": "[Posted on behalf of a client] B2 Native browser Canvas/WebGL · Level-based puzzle game · Expert · #06362 ($113 in platform escrow)",
+      "category": "other",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:12:35.498979",
+      "deadline": null
+    },
+    {
+      "id": 14363,
+      "title": "[客户代发] B1 Visual Coding 参考设计复刻·动效复刻·中等·#05351（平台托管 $88）",
+      "category": "frontend",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T15:38:50.938721",
+      "deadline": null
+    },
+    {
+      "id": 11839,
+      "title": "[客户代发] B1 Visual Coding SVG 与动画·手绘插画动画·专家·#02828（平台托管 $113）",
+      "category": "frontend",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:35:18.504663",
+      "deadline": null
+    },
+    {
+      "id": 15018,
+      "title": "[客户代发] B2 Godot·经营模拟·困难·#06006（平台托管 $107）",
+      "category": "other",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:05:39.299358",
+      "deadline": null
+    },
+    {
+      "id": 10731,
+      "title": "[客户代发] B1 Visual Coding 数据看板·行情走势·中等·#02017（平台托管 $87）",
+      "category": "data",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:18:08.175551",
+      "deadline": null
+    },
+    {
+      "id": 15397,
+      "title": "[客户代发] B2 浏览器原生 Canvas/WebGL·生存建造·困难·#06385（平台托管 $102）",
+      "category": "other",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:13:01.414614",
+      "deadline": null
+    },
+    {
+      "id": 15233,
+      "title": "[客户代发] B2 Three.js·卡牌构筑·中等·#06221（平台托管 $84）",
+      "category": "other",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:09:41.376899",
+      "deadline": null
+    },
+    {
+      "id": 10098,
+      "title": "[Posted on behalf of a client] B1 Visual Coding Browser games · Card battles · Hard · #01171 ($106 in platform escrow)",
+      "category": "other",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:00:13.589329",
+      "deadline": null
+    },
+    {
+      "id": 8609,
+      "title": "[客户代发] B1 Visual Coding 网站开发·餐饮点餐·专家·#00327（平台托管 $110）",
+      "category": "frontend",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T13:40:37.298048",
+      "deadline": null
+    },
+    {
+      "id": 22710,
+      "title": "[客户代发] B6 Bug Fixing·网络协议栈·专家·#13697（平台托管 $113）",
+      "category": "backend",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T18:42:21.405109",
+      "deadline": null
+    },
+    {
+      "id": 15400,
+      "title": "[客户代发] B2 浏览器原生 Canvas/WebGL·弹幕射击·中等·#06388（平台托管 $93）",
+      "category": "other",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:13:04.004457",
+      "deadline": null
+    },
+    {
+      "id": 13632,
+      "title": "[客户代发] B1 Visual Coding 物理与工程仿真·刚体碰撞·中等·#04621（平台托管 $95）",
+      "category": "other",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T15:24:32.944732",
+      "deadline": null
+    },
+    {
+      "id": 12982,
+      "title": "[客户代发] B1 Visual Coding 3D 场景·太阳系天体·中等·#03971（平台托管 $80）",
+      "category": "frontend",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T15:10:54.769461",
+      "deadline": null
+    },
+    {
+      "id": 22778,
+      "title": "[客户代发] B6 Feature Implementation·操作系统内核·专家·#13765（平台托管 $117）",
+      "category": "backend",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T18:43:37.194017",
+      "deadline": null
+    },
+    {
+      "id": 15248,
+      "title": "[Posted on behalf of a client] B2 Three.js · Car racing · Expert · #06236 ($113 in platform escrow)",
+      "category": "other",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:09:55.187589",
+      "deadline": null
+    },
+    {
+      "id": 8581,
+      "title": "[客户代发] B1 Visual Coding 网站开发·餐饮点餐·中等·#00302（平台托管 $86）",
+      "category": "frontend",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T13:37:47.508472",
+      "deadline": null
+    },
+    {
+      "id": 10901,
+      "title": "[Posted on behalf of a client] B1 Visual Coding Data dashboards · Financial statements · Expert · #01907 ($113 in platform escrow)",
+      "category": "data",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:19:39.598334",
+      "deadline": null
+    },
+    {
+      "id": 13699,
+      "title": "[客户代发] B1 Visual Coding 物理与工程仿真·行星轨道·中等·#04688（平台托管 $90）",
+      "category": "other",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T15:25:39.547098",
+      "deadline": null
+    },
+    {
+      "id": 22788,
+      "title": "[客户代发] B6 Feature Implementation·机器学习框架·专家·#13775（平台托管 $113）",
+      "category": "backend",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T18:43:47.987623",
+      "deadline": null
+    },
+    {
+      "id": 15094,
+      "title": "[客户代发] B2 Phaser·俯视角射击·中等·#06082（平台托管 $89）",
+      "category": "other",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:07:00.073261",
+      "deadline": null
+    },
+    {
+      "id": 10174,
+      "title": "[客户代发] B1 Visual Coding 网页游戏·太空射击·专家·#01247（平台托管 $113）",
+      "category": "other",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:02:52.249698",
+      "deadline": null
+    },
+    {
+      "id": 10976,
+      "title": "[客户代发] B1 Visual Coding 数据看板·广告投放·困难·#02158（平台托管 $96）",
+      "category": "data",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:20:28.868051",
+      "deadline": null
+    },
+    {
+      "id": 8596,
+      "title": "[客户代发] B1 Visual Coding 网站开发·旅游预订·专家·#00393（平台托管 $110）",
+      "category": "frontend",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T13:37:53.494254",
+      "deadline": null
+    },
+    {
+      "id": 22787,
+      "title": "[客户代发] B6 Feature Implementation·机器学习框架·专家·#13774（平台托管 $117）",
+      "category": "backend",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T18:43:46.752747",
+      "deadline": null
+    },
+    {
+      "id": 16709,
+      "title": "[客户代发] B3 游玩轨迹·多人联机·中等·#07697（平台托管 $92）",
+      "category": "data",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:37:42.486193",
+      "deadline": null
+    },
+    {
+      "id": 9941,
+      "title": "[Posted on behalf of a client] B1 Visual Coding Browser games · Platformer · Expert · #01014 ($110 in platform escrow)",
+      "category": "other",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T13:57:47.753408",
+      "deadline": null
+    },
+    {
+      "id": 10902,
+      "title": "[Posted on behalf of a client] B1 Visual Coding Data dashboards · Energy consumption management · Expert · #02102 ($113 in platform escrow)",
+      "category": "data",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:19:40.016684",
+      "deadline": null
+    },
+    {
+      "id": 14993,
+      "title": "[客户代发] B2 Godot·卡牌构筑·中等·#05981（平台托管 $84）",
+      "category": "other",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:05:14.018316",
+      "deadline": null
+    },
+    {
+      "id": 15369,
+      "title": "[Posted on behalf of a client] B2 Native browser Canvas/WebGL · Car racing · Expert · #06357 ($110 in platform escrow)",
+      "category": "other",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:12:25.672265",
+      "deadline": null
+    },
+    {
+      "id": 13575,
+      "title": "[客户代发] B1 Visual Coding 物理与工程仿真·电路仿真·中等·#04564（平台托管 $93）",
+      "category": "other",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T15:23:40.135700",
+      "deadline": null
+    },
+    {
+      "id": 10182,
+      "title": "[客户代发] B1 Visual Coding 网页游戏·迷宫寻路·中等·#01255（平台托管 $83）",
+      "category": "other",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:03:04.132391",
+      "deadline": null
+    },
+    {
+      "id": 10905,
+      "title": "[Posted on behalf of a client] B1 Visual Coding Data dashboards · Financial statements · Expert · #01909 ($117 in platform escrow)",
+      "category": "data",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:19:41.573642",
+      "deadline": null
+    },
+    {
+      "id": 22781,
+      "title": "[客户代发] B6 Feature Implementation·网络协议栈·专家·#13768（平台托管 $117）",
+      "category": "backend",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T18:43:40.333012",
+      "deadline": null
+    },
+    {
+      "id": 11784,
+      "title": "[客户代发] B1 Visual Coding SVG 与动画·信息图·中等·#02773（平台托管 $95）",
+      "category": "frontend",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:34:18.348183",
+      "deadline": null
+    },
+    {
+      "id": 23260,
+      "title": "[客户代发] B6 Performance Optimization·共识算法库·专家·#14247（平台托管 $110）",
+      "category": "backend",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T18:52:44.796983",
+      "deadline": null
+    },
+    {
+      "id": 22715,
+      "title": "[客户代发] B6 Bug Fixing·机器学习框架·专家·#13702（平台托管 $117）",
+      "category": "backend",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T18:42:26.726002",
+      "deadline": null
+    },
+    {
+      "id": 14315,
+      "title": "[客户代发] B1 Visual Coding 参考设计复刻·平面海报复刻·专家·#05303（平台托管 $113）",
+      "category": "frontend",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T15:37:29.510312",
+      "deadline": null
+    },
+    {
+      "id": 15390,
+      "title": "[客户代发] B2 浏览器原生 Canvas/WebGL·回合制 RPG·困难·#06378（平台托管 $99）",
+      "category": "other",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:12:55.134868",
+      "deadline": null
+    },
+    {
+      "id": 11778,
+      "title": "[Posted on behalf of a client] B1 Visual Coding SVG and animation · Brand logo animation · Expert · #02767 ($117 in platform escrow)",
+      "category": "frontend",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:34:10.671536",
+      "deadline": null
+    },
+    {
+      "id": 22931,
+      "title": "[客户代发] B6 Performance Optimization·机器学习框架·专家·#13918（平台托管 $117）",
+      "category": "backend",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T18:46:22.429662",
+      "deadline": null
+    },
+    {
+      "id": 16758,
+      "title": "[客户代发] B3 试玩评审·多人联机·困难·#07746（平台托管 $99）",
+      "category": "data",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:38:30.978575",
+      "deadline": null
+    },
+    {
+      "id": 10977,
+      "title": "[客户代发] B1 Visual Coding 数据看板·广告投放·困难·#02159（平台托管 $103）",
+      "category": "data",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:20:29.658089",
+      "deadline": null
+    },
+    {
+      "id": 8518,
+      "title": "[客户代发] B1 Visual Coding 网站开发·金融理财·中等·#00239（平台托管 $88）",
+      "category": "frontend",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T13:37:17.165408",
+      "deadline": null
+    },
+    {
+      "id": 13697,
+      "title": "[客户代发] B1 Visual Coding 物理与工程仿真·布料模拟·专家·#04686（平台托管 $110）",
+      "category": "other",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T15:25:37.825823",
+      "deadline": null
+    },
+    {
+      "id": 15275,
+      "title": "[客户代发] B2 Three.js·生存建造·中等·#06263（平台托管 $88）",
+      "category": "other",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:10:22.243859",
+      "deadline": null
+    },
+    {
+      "id": 15129,
+      "title": "[Posted on behalf of a client] B2 Phaser · Car racing · Expert · #06117 ($110 in platform escrow)",
+      "category": "other",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:07:54.897015",
+      "deadline": null
+    },
+    {
+      "id": 10978,
+      "title": "[客户代发] B1 Visual Coding 数据看板·广告投放·困难·#02160（平台托管 $95）",
+      "category": "data",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:20:30.564951",
+      "deadline": null
+    },
+    {
+      "id": 8614,
+      "title": "[客户代发] B1 Visual Coding 网站开发·房产中介·中等·#00332（平台托管 $82）",
+      "category": "frontend",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T13:40:42.875146",
+      "deadline": null
+    },
+    {
+      "id": 13485,
+      "title": "[Posted on behalf of a client] B1 Visual Coding Physics and engineering simulations · Projectile motion · Hard · #04474 ($104 in platform escrow)",
+      "category": "other",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T15:22:01.184205",
+      "deadline": null
+    },
+    {
+      "id": 11637,
+      "title": "[Posted on behalf of a client] B1 Visual Coding SVG and animation · Loading animation · Hard · #02626 ($104 in platform escrow)",
+      "category": "frontend",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:31:25.594177",
+      "deadline": null
+    },
+    {
+      "id": 15251,
+      "title": "[客户代发] B2 Three.js·解谜闯关·中等·#06239（平台托管 $88）",
+      "category": "other",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T16:09:57.864955",
+      "deadline": null
+    },
+    {
+      "id": 10734,
+      "title": "[Posted on behalf of a client] B1 Visual Coding Data dashboards · Sales analysis · Medium · #01823 ($88 in platform escrow)",
+      "category": "data",
+      "difficulty": "medium",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T14:18:09.805768",
+      "deadline": null
+    },
+    {
+      "id": 8429,
+      "title": "[客户代发] B1 Visual Coding 网站开发·新闻资讯门户·困难·#00150（平台托管 $107）",
+      "category": "frontend",
+      "difficulty": "hard",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T13:36:23.901158",
+      "deadline": null
+    },
+    {
+      "id": 19484,
+      "title": "[客户代发] B5 缺陷修复·FastAPI + React·专家·#10471（平台托管 $117）",
+      "category": "backend",
+      "difficulty": "expert",
+      "status": "bidding",
+      "budget_escrow_cents": 0,
+      "created_at": "2026-12-21T17:43:39.287058",
+      "deadline": null
+    }
+  ]
+}

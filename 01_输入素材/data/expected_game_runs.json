@@ -1,0 +1,45 @@
+{
+  "说明": "参考成品在固定种子 42 下的可复现基线（Node v24.9.0 与 Chromium 中一致）。autoPlay 使用内置 bot，按固定步长 60Hz 逐帧推进。",
+  "参考实现": "02_参考成品",
+  "seed": 42,
+  "fps": 60,
+  "runs": {
+    "recruit": {
+      "victory": true,
+      "frames": 10471,
+      "score": 97264,
+      "kills": 89,
+      "shots": 2234,
+      "hits": 812,
+      "maxCombo": 5,
+      "rank": "A",
+      "livesLeft": 4,
+      "stateHash": "85e0da5e"
+    },
+    "standard": {
+      "victory": true,
+      "frames": 12010,
+      "score": 120314,
+      "kills": 89,
+      "shots": 2623,
+      "hits": 1012,
+      "maxCombo": 5,
+      "rank": "S",
+      "livesLeft": 4,
+      "stateHash": "ff0d623f"
+    },
+    "veteran": {
+      "victory": true,
+      "frames": 14313,
+      "score": 183128,
+      "kills": 89,
+      "shots": 3310,
+      "hits": 1224,
+      "maxCombo": 5,
+      "rank": "S",
+      "livesLeft": 4,
+      "stateHash": "729c5811"
+    }
+  },
+  "generated_at": "2026-12-28T13:55:17.783Z"
+}

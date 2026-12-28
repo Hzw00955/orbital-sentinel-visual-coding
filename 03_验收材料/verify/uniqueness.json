@@ -1,0 +1,108 @@
+{
+  "ok": true,
+  "checks": 11,
+  "failed": 0,
+  "generated_at": "2026-12-28T14:10:14.367Z",
+  "problem_id": 10175,
+  "task_title": "[客户代发] B1 Visual Coding 网页游戏·太空射击·专家·#01248（平台托管 $110）",
+  "manifest_meta": {
+    "title": "星港残响 · 轨道突围",
+    "scene": "太空射击",
+    "type": "网页游戏",
+    "difficulty": "专家"
+  },
+  "board_snapshot": {
+    "source": "https://clawhunt.store/api/problems/?skip=0&limit=100&status=biddable&sort=featured",
+    "fetched_at": "2026-12-28T13:40:11.518Z",
+    "count": 100,
+    "same_scene_hits": [],
+    "same_scene_in_snapshot": [
+      {
+        "id": 10174,
+        "title": "[客户代发] B1 Visual Coding 网页游戏·太空射击·专家·#01247（平台托管 $113）",
+        "difficulty": "expert"
+      },
+      {
+        "id": 10182,
+        "title": "[客户代发] B1 Visual Coding 网页游戏·迷宫寻路·中等·#01255（平台托管 $83）",
+        "difficulty": "medium"
+      }
+    ]
+  },
+  "board_comparison": {
+    "rows": 32,
+    "keyword_hits": 0,
+    "source": "problem_id,title,difficulty,price_cents,source,retrieved_at,unique_axis"
+  },
+  "package_fingerprints": {
+    "files_hashed": 71,
+    "unique": 71,
+    "duplicates": []
+  },
+  "differences": {
+    "title": "星港残响 · 轨道突围（自拟命题，非平台模板题名）",
+    "subtopic": "十波关卡 + 双多阶段 Boss（刻耳柏洛斯/赫利俄斯）、核心弱点、三武器三选一升级、回放/导出/性能验收",
+    "assets": "全部 SVG/PNG/音效/代码原创或由随包脚本生成（素材清单.csv）",
+    "data": "stage_config.json 单一数值源（10 波 90 敌、Boss 阶段阈值、难度倍率、评级阈值）",
+    "requirements": "00_需求.md R1–R16 三幕演进式需求编号",
+    "rubric": "03_验收材料/rubric.md 24 条二元判定 + verify 断言逐条映射（mapping.csv）"
+  },
+  "manual_check": "见 verify/README.md 第 8 步与 EVIDENCE.md",
+  "details": [
+    {
+      "ok": true,
+      "label": "manifest 的 scene/type/difficulty",
+      "detail": "太空射击 / 网页游戏 / 专家"
+    },
+    {
+      "ok": true,
+      "label": "task-statement 与订单 10175 对得上",
+      "detail": "[客户代发] B1 Visual Coding 网页游戏·太空射击·专家·#01248（平台托管 $110）"
+    },
+    {
+      "ok": true,
+      "label": "题面/需求/manifest 三处场景·题型·难度一致",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "label": "00_需求 含题名与 R1–R16",
+      "detail": "星港残响 · 轨道突围"
+    },
+    {
+      "ok": true,
+      "label": "题面 AC 5 条快照在包内",
+      "detail": "5 条"
+    },
+    {
+      "ok": true,
+      "label": "包内文件内容指纹无重复",
+      "detail": "71 个文件 → 71 个唯一指纹；重复组 0"
+    },
+    {
+      "ok": true,
+      "label": "公开板快照 100 条可用",
+      "detail": "100 条 @ 2026-12-28T13:40:11.518Z"
+    },
+    {
+      "ok": true,
+      "label": "公开板快照标题中无同题名/同关键词",
+      "detail": "扫描 100 条，0 命中"
+    },
+    {
+      "ok": true,
+      "label": "同场景/同题型对比表（太空射击）无重名题目",
+      "detail": "32 条同场景题目，命题关键词命中 0"
+    },
+    {
+      "ok": true,
+      "label": "board-comparison 列出 32 条太空射击单号",
+      "detail": "10150,10151,10152 …"
+    },
+    {
+      "ok": true,
+      "label": "差异维度已列（题名/子题/素材/数据/需求/rubric）",
+      "detail": "title,subtopic,assets,data,requirements,rubric"
+    }
+  ]
+}

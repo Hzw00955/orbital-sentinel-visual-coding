@@ -1,0 +1,64 @@
+{
+  "schema": "clawhunt-visual-coding-problem-pack/1.0",
+  "problem_id": 10175,
+  "task_title": "[客户代发] B1 Visual Coding 网页游戏·太空射击·专家·#01248（平台托管 $110）",
+  "title": "星港残响 · 轨道突围",
+  "scene": "太空射击",
+  "type": "网页游戏",
+  "difficulty": "专家",
+  "category": "Visual Coding",
+  "price_cents": 10600,
+  "currency": "USD",
+  "language": "zh-CN",
+  "delivered_at": "2026-12-28",
+  "deadline_utc": "2026-12-31T11:52:45Z",
+  "license": "MIT + AI training/evaluation/revision permission (see LICENSE.txt)",
+  "parts": {
+    "requirements": "00_需求.md",
+    "input_assets": "01_输入素材/",
+    "reference_solution": "02_参考成品/",
+    "rubric_and_verification": "03_验收材料/"
+  },
+  "entry_points": {
+    "game": "02_参考成品/index.html",
+    "config": "01_输入素材/data/stage_config.json",
+    "rubric": "03_验收材料/rubric.md",
+    "verify_all": "node 03_验收材料/verify/run-all.mjs",
+    "evidence": "EVIDENCE.md"
+  },
+  "baseline": {
+    "seed": 42,
+    "autoPlay": {
+      "recruit": {
+        "frames": 10471,
+        "score": 97264,
+        "rank": "A",
+        "stateHash": "85e0da5e"
+      },
+      "standard": {
+        "frames": 12010,
+        "score": 120314,
+        "rank": "S",
+        "stateHash": "ff0d623f"
+      },
+      "veteran": {
+        "frames": 14313,
+        "score": 183128,
+        "rank": "S",
+        "stateHash": "729c5811"
+      }
+    }
+  },
+  "unique_axis": [
+    "自拟命题《星港残响 · 轨道突围》与十波关卡 + 双多阶段 Boss（刻耳柏洛斯/赫利俄斯）+ 核心弱点 ×1.5 + 三武器三选一升级 + 回放哈希校验 + 战绩卡/CSV/回放导出 + 对象池性能验收",
+    "stage_config.json 单一数值源 + 覆盖训练/评测/改写的原创素材授权",
+    "R1–R16 需求编号与 24 条二元 rubric、verify 脚本行级映射"
+  ],
+  "manifest": {
+    "files": 67,
+    "total_bytes": 4965920,
+    "generated_at": "2026-12-28T14:07:35.410Z",
+    "csv": "素材清单.csv",
+    "sha256": "素材清单.sha256"
+  }
+}

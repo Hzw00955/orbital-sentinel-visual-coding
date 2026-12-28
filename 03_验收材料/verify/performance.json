@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "checkedAt": "2026-12-28T14:07:43.329Z",
+  "node": {
+    "soakFrames": 39834,
+    "goal": 36000,
+    "runs": 3,
+    "totalMs": 1851.4,
+    "avgMsPerFrame": 0.0465,
+    "p50": 0.0228,
+    "p99": 19.8162,
+    "maxObj": {
+      "playerBullets": 32,
+      "enemyBullets": 130,
+      "particles": 160,
+      "drops": 8,
+      "enemies": 8
+    },
+    "perRun": [
+      {
+        "frames": 12010,
+        "ms": 1093.3,
+        "victory": true,
+        "score": 120314
+      },
+      {
+        "frames": 15157,
+        "ms": 492.8,
+        "victory": true,
+        "score": 185731
+      },
+      {
+        "frames": 12667,
+        "ms": 265.3,
+        "victory": true,
+        "score": 121297
+      }
+    ]
+  },
+  "browser": {
+    "frames": 3600,
+    "avgMs": 0.08738888886653715,
+    "p99": 1.2999999970197678,
+    "maxMs": 18.100000008940697,
+    "maxEnemyBullets": 53,
+    "phase": "playing"
+  },
+  "passed": 13,
+  "failed": 0
+}

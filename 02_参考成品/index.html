@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星港残响 · 轨道突围 — 太空射击 Visual Coding 参考成品</title>
+<meta name="description" content="星港残响·轨道突围：10 波、5 类敌机、2 个 Boss、3 种武器与 3 档难度的确定性 60Hz 太空射击网页游戏（纯代码生成，零外部资源）。">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">◆</span>
+    <h1>星港残响 · 轨道突围</h1>
+    <span class="brand-sub">太空射击 · Visual Coding 网页游戏 · 专家题参考成品</span>
+  </div>
+  <div class="topbar-actions">
+    <button id="btn-help" class="btn ghost" type="button">说明 H</button>
+    <button id="btn-mute" class="btn ghost" type="button">音效 开</button>
+    <button id="btn-pause" class="btn ghost" type="button">暂停 P</button>
+  </div>
+</header>
+
+<main class="stage">
+  <div id="game-wrap" class="game-wrap">
+    <canvas id="game-canvas" width="1280" height="720" aria-label="星港残响·轨道突围 游戏画面"></canvas>
+
+    <div id="hud" class="hud" hidden>
+      <div class="hud-left">
+        <div class="hud-chip"><span>得分</span><b id="hud-score">0</b></div>
+        <div class="hud-chip"><span>连击</span><b id="hud-combo">x0</b></div>
+      </div>
+      <div class="hud-center">
+        <div id="hud-wave" class="hud-wave">第 1 / 10 波</div>
+        <div id="hud-wave-title" class="hud-wave-title"></div>
+      </div>
+      <div class="hud-right">
+        <div class="hud-chip"><span>生命</span><b id="hud-lives">♥♥♥</b></div>
+        <div class="hud-chip"><span>武器</span><b id="hud-weapon">散射 Lv.1</b></div>
+        <div class="hud-chip"><span>爆破弹</span><b id="hud-bombs">x1</b></div>
+      </div>
+      <div id="boss-bar" class="boss-bar" hidden>
+        <span id="boss-name" class="boss-name">旗舰</span>
+        <div class="boss-track"><div id="boss-fill" class="boss-fill"></div></div>
+      </div>
+    </div>
+
+    <div id="screen-title" class="overlay">
+      <div class="panel title-panel">
+        <div class="eyebrow">ORBITAL SENTINEL · VISUAL CODING 网页游戏 · 专家题参考成品</div>
+        <h2 class="game-title">星港残响 <span>轨道突围</span></h2>
+        <p class="lead">星港第七码头告急。驾驶「黎明号」穿过十波封锁线，击毁两艘旗舰，把补给船送出轨道。</p>
+        <div class="title-grid">
+          <div class="field">
+            <label>难度</label>
+            <div class="radio-row" id="difficulty-row" role="radiogroup" aria-label="难度">
+              <label class="radio"><input type="radio" name="difficulty" value="recruit"><span><b>新兵</b><small>敌机 80% 血量 · 弹速 85% · 得分 80%</small></span></label>
+              <label class="radio"><input type="radio" name="difficulty" value="standard" checked><span><b>标准</b><small>基准数值：敌机 100% · 弹速 100% · 得分 100%</small></span></label>
+              <label class="radio"><input type="radio" name="difficulty" value="veteran"><span><b>老兵</b><small>敌机 120% 血量 · 弹速 110% · 得分 150%</small></span></label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="seed-input">随机种子（相同种子 + 相同操作 = 相同战局）</label>
+            <div class="seed-row">
+              <input id="seed-input" type="number" inputmode="numeric" min="0" step="1" value="42" aria-label="随机种子">
+              <button id="btn-seed-roll" class="btn ghost small" type="button">随机</button>
+            </div>
+            <p class="field-hint">建议在自动验收/录制演示时固定 42 或 10175。</p>
+          </div>
+          <div class="field">
+            <label>无障碍与手感</label>
+            <div class="toggle-row">
+              <label class="toggle"><input type="checkbox" id="opt-high-contrast"><span>强对比模式 F</span></label>
+              <label class="toggle"><input type="checkbox" id="opt-reduced-flash"><span>减弱闪光抖动</span></label>
+              <label class="toggle"><input type="checkbox" id="opt-colorblind"><span>色弱友好配色</span></label>
+              <label class="toggle"><input type="checkbox" id="opt-autofire"><span>自动射击 T</span></label>
+            </div>
+          </div>
+        </div>
+        <div class="title-actions">
+          <button id="btn-start" class="btn primary big" type="button">开始任务 <kbd>Enter</kbd></button>
+          <button id="btn-replay-demo" class="btn ghost" type="button">载入演示回放（自动通关，约 40 秒）</button>
+          <label class="btn ghost file-btn" for="file-replay">导入回放 JSON<input id="file-replay" type="file" accept=".json,application/json"></label>
+        </div>
+        <div class="key-legend">
+          <div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / 方向键 移动</div>
+          <div><kbd>空格</kbd> / <kbd>J</kbd> 持续射击（可长按）</div>
+          <div><kbd>Shift</kbd> / <kbd>K</kbd> 冲刺（2 充能 · 15 帧无敌）</div>
+          <div><kbd>X</kbd> / <kbd>L</kbd> 清屏爆破弹（1 颗，清敌弹并伤敌）</div>
+          <div><kbd>P</kbd> / <kbd>Esc</kbd> 暂停 · <kbd>M</kbd> 静音 · <kbd>H</kbd> 说明</div>
+          <div>触屏：左侧拖动移动 · 右下 射击 / 冲刺 / 爆破 按钮</div>
+        </div>
+        <div class="best-line" id="title-best">最高分：新兵 0 · 标准 0 · 老兵 0</div>
+        <div class="footnote">纯代码生成 · 零外部资源 · 固定时间步 60Hz · 本地存储仅保存设置与最近成绩</div>
+      </div>
+    </div>
+
+    <div id="screen-upgrade" class="overlay" hidden>
+      <div class="panel upgrade-panel">
+        <div class="eyebrow">WAVE CLEARED</div>
+        <h2>第 <span id="upgrade-wave">1</span> 波肃清 — 选择一项强化</h2>
+        <p class="lead" id="upgrade-bonus"></p>
+        <div id="upgrade-cards" class="cards"></div>
+        <div class="footnote">数字键 1 / 2 / 3 选择 · 未满级武器强化优先，补位为装甲/爆破弹/情报分数</div>
+      </div>
+    </div>
+
+    <div id="screen-pause" class="overlay" hidden>
+      <div class="panel pause-panel">
+        <div class="eyebrow">PAUSED</div>
+        <h2>任务暂停</h2>
+        <p class="lead">游戏逻辑已冻结；关闭页面或切走窗口会自动暂停。</p>
+        <div class="pause-actions">
+          <button id="btn-pause-resume" class="btn primary" type="button">继续任务 <kbd>P</kbd></button>
+          <button id="btn-pause-restart" class="btn ghost" type="button">重新开始</button>
+          <button id="btn-pause-title" class="btn ghost" type="button">返回标题</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="screen-result" class="overlay" hidden>
+      <div class="panel result-panel">
+        <div class="eyebrow">MISSION REPORT</div>
+        <h2 id="res-title">轨道突围成功</h2>
+        <p class="lead" id="res-sub"></p>
+        <div class="result-grid">
+          <div class="rank-ring"><span id="res-rank">A</span></div>
+          <div class="stat-grid">
+            <div class="stat"><span>得分</span><b id="res-score">0</b></div>
+            <div class="stat"><span>击杀</span><b id="res-kills">0</b></div>
+            <div class="stat"><span>命中率</span><b id="res-acc">0%</b></div>
+            <div class="stat"><span>最大连击</span><b id="res-combo">x0</b></div>
+            <div class="stat"><span>用时</span><b id="res-time">0:00.0</b></div>
+            <div class="stat"><span>到达波次</span><b id="res-wave">1 / 10</b></div>
+          </div>
+        </div>
+        <div class="result-actions">
+          <button id="btn-export-card" class="btn primary" type="button">导出战绩卡 PNG</button>
+          <button id="btn-export-csv" class="btn ghost" type="button">导出本机战绩 CSV</button>
+          <button id="btn-restart" class="btn ghost" type="button">再来一局 <kbd>R</kbd></button>
+          <button id="btn-title" class="btn ghost" type="button">返回标题</button>
+          <button id="btn-save-replay" class="btn ghost" type="button">保存本局回放 JSON</button>
+        </div>
+        <div id="history-wrap" class="history-wrap">
+          <h3>本机战绩（最近 10 局，localStorage）</h3>
+          <div class="table-scroll">
+            <table id="history-table">
+              <thead><tr><th>时间</th><th>难度</th><th>结果</th><th>得分</th><th>评级</th><th>击杀</th><th>命中率</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="screen-help" class="overlay" hidden>
+      <div class="panel help-panel">
+        <div class="eyebrow">FIELD MANUAL</div>
+        <h2>作战说明</h2>
+        <div class="help-grid">
+          <section>
+            <h3>操作</h3>
+            <ul>
+              <li><kbd>W A S D</kbd> / 方向键：移动（角色限制在屏幕下半区）</li>
+              <li><kbd>空格</kbd> / <kbd>J</kbd>：持续射击；<kbd>T</kbd> 切换自动射击</li>
+              <li><kbd>Shift</kbd> / <kbd>K</kbd>：冲刺 10 帧位移 + 15 帧无敌，2 充能，每 120 帧回充 1 次</li>
+              <li><kbd>X</kbd> / <kbd>L</kbd>：清屏爆破弹，清除全部敌弹并对所有敌机造成 20 伤害</li>
+              <li><kbd>P</kbd> / <kbd>Esc</kbd>：暂停；<kbd>M</kbd>：静音；<kbd>H</kbd>：本说明</li>
+              <li>触屏：左侧摇杆拖动移动，右侧按钮 射击 / 冲刺 / 爆破</li>
+            </ul>
+          </section>
+          <section>
+            <h3>规则</h3>
+            <ul>
+              <li>10 波敌人；第 5 波 Boss「刻耳柏洛斯」（2 阶段），第 10 波 Boss「赫利俄斯」（3 阶段）</li>
+              <li>第 2 阶段起 Boss 弱点核心暴露：命中核心伤害 ×1.5</li>
+              <li>敌机 5 类：侦察机、蜂群机、炮艇、自爆机、护卫机；Boss 第 2/3 阶段会召唤增援</li>
+              <li>玩家初始 3 生命（上限 4），受击后 72 帧无敌；连击窗口 120 帧，最高 x5</li>
+              <li>波间三选一强化：散射 / 追踪 / 穿透 Lv1–Lv3；补给为装甲修复（生命 +1）、爆破弹 +1、情报分析（+1500 分）</li>
+              <li>结算 = 击杀得分（×连击×难度倍率）+ 每波肃清奖励（基础 3000 + max(0, 480 − 已用时秒) × 10，×难度倍率）</li>
+              <li>评级（仅胜利）：S ≥ 100000，A ≥ 70000，B ≥ 45000，其余 C；失败记为 —</li>
+            </ul>
+          </section>
+          <section>
+            <h3>无障碍 / 数据</h3>
+            <ul>
+              <li><kbd>F</kbd> 强对比模式：描边加粗、白字黑底、星空不闪烁</li>
+              <li>减弱闪光抖动：关闭受击闪屏与镜头抖动</li>
+              <li>色弱友好配色：Okabe-Ito 色板 + 各敌机形状差异</li>
+              <li>固定步长 60 Hz 逻辑；同种子 + 同输入序列 = 相同结果（回放哈希验证）</li>
+              <li>本地存储键前缀 <code>sg10175_</code>：settings / history / best（不联网、不上传）</li>
+            </ul>
+          </section>
+        </div>
+        <div class="help-actions"><button id="btn-help-close" class="btn primary" type="button">知道了 <kbd>H</kbd></button></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="touch-controls" id="touch-controls" aria-label="触屏操作">
+    <div id="touch-zone" class="touch-zone"><div id="touch-knob" class="touch-knob"></div></div>
+    <div class="touch-buttons">
+      <button id="touch-fire" class="touch-btn fire" type="button">射击</button>
+      <button id="touch-dash" class="touch-btn" type="button">冲刺</button>
+      <button id="touch-bomb" class="touch-btn" type="button">爆破</button>
+    </div>
+  </div>
+
+  <footer class="statusbar">
+    <span>星港残响 · 轨道突围 — Visual Coding 网页游戏 · 太空射击 · 专家题参考成品</span>
+    <span id="perf-line" class="perf-line">逻辑均值 — ms/帧 · 固定步长 60 Hz</span>
+  </footer>
+</main>
+
+<script src="src/prng.js"></script>
+<script src="src/config.js"></script>
+<script src="src/entities.js"></script>
+<script src="src/waves.js"></script>
+<script src="src/ai.js"></script>
+<script src="src/replay.js"></script>
+<script src="src/storage.js"></script>
+<script src="src/game.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/render.js"></script>
+<script src="src/demo_replay.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>

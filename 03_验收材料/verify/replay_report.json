@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "checkedAt": "2026-12-28T14:11:45.286Z",
+  "demo": {
+    "file": "01_输入素材/data/demo_replay.json",
+    "frames": 12010,
+    "masks": 12010,
+    "picks": 9,
+    "stateHash": "ff0d623f",
+    "replayHash": "ff0d623f",
+    "hashMatch": true,
+    "score": 120314,
+    "rank": "S"
+  },
+  "live": {
+    "seed": 42,
+    "difficulty": "standard",
+    "frames": 12010,
+    "stateHash": "ff0d623f",
+    "replayHash": "ff0d623f",
+    "hashMatch": true,
+    "score": 120314,
+    "rank": "S",
+    "picks": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "passed": 26,
+  "failed": 0
+}

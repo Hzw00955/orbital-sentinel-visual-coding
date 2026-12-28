@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "mode": "compare",
+  "checkedAt": "2026-12-28T14:10:13.376Z",
+  "thresholdPct": 1.5,
+  "tolPerChannel": 12,
+  "frames": [
+    0,
+    600,
+    1800
+  ],
+  "results": [
+    {
+      "name": "frame 0 状态对齐",
+      "ok": true,
+      "detail": "tick=0 wave=1 score=0 hash=e1a91a9b"
+    },
+    {
+      "name": "frame 0 尺寸 1280×720",
+      "ok": true,
+      "detail": "1280x720"
+    },
+    {
+      "name": "frame 0 像素差异 ≤1.5%",
+      "ok": true,
+      "detail": "{\"diff\":0,\"total\":921600,\"ratioPct\":0,\"thresholdPct\":1.5}",
+      "ratio": 0
+    },
+    {
+      "name": "frame 600 状态对齐",
+      "ok": true,
+      "detail": "tick=600 wave=1 score=1500 hash=593bc128"
+    },
+    {
+      "name": "frame 600 尺寸 1280×720",
+      "ok": true,
+      "detail": "1280x720"
+    },
+    {
+      "name": "frame 600 像素差异 ≤1.5%",
+      "ok": true,
+      "detail": "{\"diff\":0,\"total\":921600,\"ratioPct\":0,\"thresholdPct\":1.5}",
+      "ratio": 0
+    },
+    {
+      "name": "frame 1800 状态对齐",
+      "ok": true,
+      "detail": "tick=1800 wave=4 score=34974 hash=623b1eca"
+    },
+    {
+      "name": "frame 1800 尺寸 1280×720",
+      "ok": true,
+      "detail": "1280x720"
+    },
+    {
+      "name": "frame 1800 像素差异 ≤1.5%",
+      "ok": true,
+      "detail": "{\"diff\":0,\"total\":921600,\"ratioPct\":0,\"thresholdPct\":1.5}",
+      "ratio": 0
+    }
+  ],
+  "failed": 0
+}

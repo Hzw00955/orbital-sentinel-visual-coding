@@ -1,0 +1,78 @@
+{
+  "ok": true,
+  "checkedAt": "2026-12-28T14:10:07.791Z",
+  "browser": "Chromium 161.0.8219.4",
+  "viewport": "1440x900",
+  "url": "file://.../02_参考成品/index.html",
+  "tests": [
+    {
+      "id": "T1",
+      "name": "页面加载就绪、零运行时外部资源、无报错",
+      "ok": true
+    },
+    {
+      "id": "T2",
+      "name": "标题页控件默认值（难度/种子/选项/音效）",
+      "ok": true
+    },
+    {
+      "id": "T3",
+      "name": "Enter 开始一局，HUD 显示并推进",
+      "ok": true
+    },
+    {
+      "id": "T4",
+      "name": "键盘 WASD/方向键移动与空格射击",
+      "ok": true
+    },
+    {
+      "id": "T5",
+      "name": "冲刺消耗充能、X 炸弹清零敌弹",
+      "ok": true
+    },
+    {
+      "id": "T6",
+      "name": "P 暂停（ tick 停增）与恢复",
+      "ok": true
+    },
+    {
+      "id": "T7",
+      "name": "H 打开说明（暂停），Esc 关闭回到暂停面板，再 P 恢复",
+      "ok": true
+    },
+    {
+      "id": "T8",
+      "name": "M 静音、F 高对比、T 自动射击开关并落盘设置",
+      "ok": true
+    },
+    {
+      "id": "T9",
+      "name": "难度与种子选择生效并持久化",
+      "ok": true
+    },
+    {
+      "id": "T10",
+      "name": "autoPlay 标准难度 seed=42：结果页、战绩表、最高分、刷新后持久化",
+      "ok": true
+    },
+    {
+      "id": "T11",
+      "name": "导出战绩卡 PNG（1200×675）、本机战绩 CSV（BOM/9列）、本局回放 JSON",
+      "ok": true
+    },
+    {
+      "id": "T12",
+      "name": "导入回放 JSON 并 8× 速重放：末帧哈希一致（回放不写存档）",
+      "ok": true
+    },
+    {
+      "id": "T13",
+      "name": "375×812 窄屏：无横向溢出，开局后触屏摇杆与 3 个按钮可见可用",
+      "ok": true
+    }
+  ],
+  "passed": 13,
+  "failed": 0,
+  "consoleErrors": [],
+  "pageErrors": []
+}
